@@ -5,11 +5,7 @@ const PIN_HASH = "75e6f5d725bf43633be29381821d35cb9d53be564eabc54c2d677c237d25cb
 const PIN_ITER = 200000;
 
 const UNLOCK_MINUTES = 120;      // how long the unlock lasts on this device
-<<<<<<< HEAD
 const FREE_TRIES = 5;            // wrong tries allowed before a lockout starts
-=======
-const FREE_TRIES = 3;            // wrong tries allowed before a lockout starts
->>>>>>> 15bb5960a5a65c5ceb78fa0e324f311dc6ff83c5
 const BASE_LOCK_SECONDS = 30;    // lockout doubles each further round, max 15 min
 
 const dots = [0, 1, 2, 3].map(i => document.getElementById("dot" + i));
@@ -117,11 +113,7 @@ function triggerSuccess() {
   hint.textContent = "Unlocked! 💛 Opening your gift...";
   hint.classList.add("success-msg");
   setTimeout(() => overlay.classList.add("fade-out"), 650);
-<<<<<<< HEAD
   setTimeout(() => window.navigateWithTransition("HBD.html"), 650);
-=======
-  setTimeout(() => { window.location.href = "HBD.html"; }, 1250);
->>>>>>> 15bb5960a5a65c5ceb78fa0e324f311dc6ff83c5
 }
 
 async function checkPin() {

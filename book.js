@@ -42,10 +42,7 @@ function layout() {
   scaler.style.transform = "translate(-50%, -50%) scale(" + s + ")";
 }
 layout();
-<<<<<<< HEAD
 scaler.classList.add("is-ready");
-=======
->>>>>>> 15bb5960a5a65c5ceb78fa0e324f311dc6ff83c5
 let resizeTimer;
 window.addEventListener("resize", function () {
   clearTimeout(resizeTimer);
